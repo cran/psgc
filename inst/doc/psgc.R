@@ -34,6 +34,10 @@ nrow(city_mun)
 ## ----filter-city-mun----------------------------------------------------------
 nrow(get_psgc(geographic_level = "city_mun"))
 
+## ----areas--------------------------------------------------------------------
+get_provinces(region = "01")
+head(get_barangays(city_mun = "0102801000"))
+
 ## ----older-release------------------------------------------------------------
 ph_2023 <- get_psgc("Q1_2023")
 nrow(ph_2023)
@@ -82,4 +86,7 @@ map_psgc("0100000000")  # forward to the latest release
 
 ## ----map-psgc-target----------------------------------------------------------
 map_psgc("0100000000", to = "Q4_2023")
+
+## ----correspondence-----------------------------------------------------------
+pair_psgc("Q2_2024", "Q3_2024", changes_only = TRUE)
 

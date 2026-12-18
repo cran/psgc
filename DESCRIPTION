@@ -1,7 +1,7 @@
 Package: psgc
 Type: Package
 Title: Philippine Standard Geographic Code
-Version: 0.2.0
+Version: 0.2.1
 Description: Provides access to the Philippine Standard Geographic Code (PSGC),
     an official classification system for geographic areas in the Philippines
     published by the Philippine Statistics Authority (PSA). Includes area names,
@@ -30,8 +30,8 @@ Depends: R (>= 3.5)
 URL: https://yng-me.github.io/psgc/
 Config/roxygen2/version: 8.1.1
 NeedsCompilation: no
-Packaged: 2026-11-17 06:44:15 UTC; bhasabdulsamad
+Packaged: 2026-12-18 10:08:36 UTC; bhasabdulsamad
 Author: Bhas Abdulsamad [aut, cre, cph] (ORCID:
     <https://orcid.org/0009-0002-5891-8124>)
 Repository: CRAN
-Date/Publication: 2026-11-17 09:00:02 UTC
+Date/Publication: 2026-12-18 22:40:09 UTC
